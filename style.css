@@ -1,0 +1,122 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* body{
+  padding: 30px;
+} */
+
+ img{
+  /* border-radius: 30px; */
+  width: 100%;
+}
+
+p,
+span{
+  font-size: 16px;
+  font-family: "Outfit", sans-serif;
+  color: hsl(30, 10%, 34%);
+}
+
+li{
+  font-size: 14px;
+  font-family: "Outfit", sans-serif;
+  color: hsl(30, 10%, 34%);
+}
+
+/* .section-1{
+  display: grid;
+  gap: 15px;
+} */
+
+.img-text{
+  padding: 15px 30px;
+}
+
+.img-text h2{
+    font-family: "Young Serif", serif;
+    font-size: 3rem;
+    padding-bottom: 15px;
+    color: hsl(24, 5%, 18%);
+}
+
+
+.section-2,
+.section-3,
+.section-4{
+  padding: 20px 0;
+  margin: 0 30px;
+}
+
+.section-5{
+  margin: 0 30px;
+  padding-top: 20px;
+}
+
+.section-2{
+  background-color: hsl(330, 100%, 98%);
+  padding: 20px;
+  margin-top: 10px;
+}
+
+.section-2 h3{
+  color: hsl(332, 51%, 32%);
+  font-family: "Outfit", sans-serif;
+}
+
+.section-2 ul,
+.section-3 ul{
+  padding: 10px 20px;
+  line-height: 30px;
+}
+
+.section-3 h2,
+.section-4 h2,
+.section-5 h2{
+  color: hsl(14, 45%, 36%);
+  font-family: "Young Serif", serif;
+  font-size: 28px;
+}
+
+.section-4 ol{
+  padding: 10px 20px;
+  line-height: 30px;
+}
+
+.section-5 h2{
+  padding-bottom: 20px;
+}
+
+
+/*
+.table{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}*/
+
+.calories,
+.carbs,
+.protein,
+.fat{
+  padding: 15px 30px;
+  display: grid;
+  /* border-bottom: 1px solid grey;
+  display: grid; */
+  grid-template-columns: 1fr 1fr;
+}
+
+.span-1{
+  color: hsl(14, 45%, 36%);
+  font-weight: 700;
+}
+
+hr{
+  margin: 0 30px;
+}
+
+footer{
+  padding: 20px 30px;
+}
